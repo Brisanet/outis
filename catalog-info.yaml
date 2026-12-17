@@ -1,0 +1,25 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: outis
+  title: Outis
+  description: >-
+    Biblioteca Go para criar e gerenciar rotinas em scripts. Cuida do intervalo e
+    do horário de execução, do controle de concorrência, das novas tentativas e
+    dos logs de cada rotina.
+  annotations:
+    github.com/project-slug: Brisanet/outis
+  tags:
+    - go
+    - library
+    - rotinas
+    - agendamento
+  links:
+    - url: https://github.com/Brisanet/outis
+      title: Repositório
+      icon: github
+      type: repository
+spec:
+  type: library
+  lifecycle: production
+  owner: group:default/arquitetos-backend
