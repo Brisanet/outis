@@ -1,8 +1,8 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: outis
-  title: Outis
+  name: outis-lib
+  title: Outis Lib
   description: >-
     Biblioteca Go para criar e gerenciar rotinas em scripts. Cuida do intervalo e
     do horário de execução, do controle de concorrência, das novas tentativas e
